@@ -1,1 +1,5 @@
-This is the Ai Product recoment project. 
+This is the AI Product Recommendation Project.
+
+Developed using Python, Flask, and Machine Learning.
+
+Created by Ali Haider.
